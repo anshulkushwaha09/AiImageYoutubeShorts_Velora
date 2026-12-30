@@ -4,7 +4,7 @@
 
 ## 📖 Description
 
-Welcome to the **AI-Youtube-Shorts-Generator**. This application provides infinite content with zero manual editing. It acts as a fully automated video factory that transforms trending topics into engaging YouTube Shorts. Using powerful tools like Gemini AI, Edge-TTS, and dynamic FFmpeg editing, it simplifies video creation for everyone.
+Welcome to the **AI-Youtube-Shorts-Generator**. This application provides infinite content with zero manual editing. It acts as a fully automated video factory that transforms trending topics into engaging YouTube Shorts. Using powerful tools like Gemini AI, Edge-TTS, and dynamic FFmpeg editing, it simplifies video creation for everyone
 
 ## 🚀 Getting Started
 
